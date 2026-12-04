@@ -165,7 +165,7 @@ with col_title:
 # MANUAL NAV UPDATE
 # =========================
 
-previous_nav = 253.51
+previous_nav = 255.76
 weekly_start_nav = 253.45
 
 # =========================
